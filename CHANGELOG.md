@@ -1,5 +1,11 @@
 # subbly-builder-default
 
+## 1.3.2
+
+### Patch Changes
+
+- Site version 1.3.2. Bump next from 16.4.4 to 16.4.6, @subbly/api-client from 0.9.2 to 0.9.3, @subbly/kit from 0.3.4 to 0.3.5, @subbly/react from 0.3.5 to 0.3.6 and @subbly/sdk from 0.6.25 to 0.6.29
+
 ## 1.3.1
 
 ### Patch Changes
