@@ -252,17 +252,17 @@ importers:
         specifier: ^1.2.7
         version: 1.2.8(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@subbly/api-client':
-        specifier: ^0.9.2
-        version: 0.9.2
+        specifier: ^0.9.3
+        version: 0.9.3
       '@subbly/kit':
-        specifier: ^0.3.4
-        version: 0.3.4
-      '@subbly/react':
         specifier: ^0.3.5
         version: 0.3.5
+      '@subbly/react':
+        specifier: ^0.3.6
+        version: 0.3.6
       '@subbly/sdk':
-        specifier: ^0.6.25
-        version: 0.6.25
+        specifier: ^0.6.29
+        version: 0.6.29
       '@tanstack/react-query':
         specifier: ^5.74.7
         version: 5.84.1(react@19.3.1)
@@ -294,11 +294,11 @@ importers:
         specifier: ^12.16.0
         version: 12.23.12(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       next:
-        specifier: 16.4.4
-        version: 16.4.4(@babel/core@7.28.4)(@types/node@20.19.9)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 16.4.6
+        version: 16.4.6(@babel/core@7.28.4)(@types/node@20.19.9)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       next-intl:
         specifier: ^4.14.2
-        version: 4.14.2(@swc/helpers@0.5.23)(next@16.4.4(@babel/core@7.28.4)(@types/node@20.19.9)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+        version: 4.14.2(@swc/helpers@0.5.23)(next@16.4.6(@babel/core@7.28.4)(@types/node@20.19.9)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       next-themes:
         specifier: ^0.4.6
         version: 0.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -335,7 +335,7 @@ importers:
     devDependencies:
       '@subbly/swc-plugin-add-element-source':
         specifier: ^0.4.0
-        version: 0.4.0(next@16.4.4(@babel/core@7.28.4)(@types/node@20.19.9)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
+        version: 0.4.0(next@16.4.6(@babel/core@7.28.4)(@types/node@20.19.9)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
       '@tailwindcss/postcss':
         specifier: ^4
         version: 4.1.11
@@ -806,57 +806,57 @@ packages:
     resolution: {integrity: sha512-bndDP83naYYkfayr/qhBHMhk0YGwS1iv6vaEGcr0SQbO0IZtbOPqjKjds/WcG+bJA+1T5vCx6kprKOzn5Bg+Vw==}
     engines: {node: '>=18'}
 
-  '@next/env@16.4.4':
-    resolution: {integrity: sha512-6/3ZuELR0tPLgNigvv8d/LAmfLIo1IpNfvrI/AHCAl9w9D0DNVGQGvo+OLPzAWR+WMW3vVyO7HaW0kfL97huBg==}
+  '@next/env@16.4.6':
+    resolution: {integrity: sha512-SunBjJ6t+oBtecS3dTjdVuMhUogP5wD/vrGL5EVuQYM1iS4O5ilL51HkiJ3sPjMzRHiCChvr4dbaSJbR7F3lxA==}
 
-  '@next/swc-darwin-arm64@16.4.4':
-    resolution: {integrity: sha512-1KlZ5IJ7zcLBZvqG1q7nuRWm2LAAN4C3iBqqoBCRRl1UEv0A4k6Rek+x3j23UiWf8Gz+VsN+M/LylAWkxpm2mg==}
+  '@next/swc-darwin-arm64@16.4.6':
+    resolution: {integrity: sha512-kJ4VVZkley17xKaJx72QN2IBqjrj7zenCQZaUF0l9ShS/1Mt2kW4+Z5KGG6vgr3L/J562xTOizVyM1iA/u5nlg==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [darwin]
 
-  '@next/swc-darwin-x64@16.4.4':
-    resolution: {integrity: sha512-Tb7efFdhbS/ph74RS7wob84gXGM58qxoO/WrkiMsTmy/JZktKOKBeiM45W0E/b8JfBzZJdexQqSmvedBwDK0PA==}
+  '@next/swc-darwin-x64@16.4.6':
+    resolution: {integrity: sha512-eIPGZIqC+8JKaeZmvnCANJQF4xWkkHqSnAAajtFxgwDMAOnCgxNvP52SeWZ41PyVwoe+Le/NQuZSaQ8j7YshSA==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [darwin]
 
-  '@next/swc-linux-arm64-gnu@16.4.4':
-    resolution: {integrity: sha512-wojSfLnH8RRImhtbcn3Dlx9JICh6aQHgDA33XDr+EPua2tt7Q/yjDn0FTAbqfNlLrBmOASAGhLh6NvBk9L3gzw==}
+  '@next/swc-linux-arm64-gnu@16.4.6':
+    resolution: {integrity: sha512-9nI6O8vvczH2D9ZNdMGqb/3NuT15T9ksOZnAmx9/gjF2cOi74+xxyf1Hk96uIMfm14c9y6wHeBq6SH8g6udvcA==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@next/swc-linux-arm64-musl@16.4.4':
-    resolution: {integrity: sha512-zgxpGOZaR+2O6dOk5ZAUkKgH92ZtqNg3ohzyg2HmWc2N+AZH4dEpTwdpB0e5MR9YRVdVDUkEM5g6c3TWWn8g1g==}
+  '@next/swc-linux-arm64-musl@16.4.6':
+    resolution: {integrity: sha512-7/qPhTxDp2ScluOJOhLuhWmlA17o1yZ0SIgpISBCpBxXgtnK4+KGywBpFkfLPiU1rnSM1faFGzYkH6i7JdTrqA==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@next/swc-linux-x64-gnu@16.4.4':
-    resolution: {integrity: sha512-fg3Wr030Y3BDkCXi6HGsPz0BUPTGZJS8TZSrCO0tS3O/KBsCyx4eP6aeaizCpGmcUKhtb4l7JoMc88QO2qBl2g==}
+  '@next/swc-linux-x64-gnu@16.4.6':
+    resolution: {integrity: sha512-oOpbNa8XOW1qCGd9VvzC4fbkkRxEls7/WI6tz+YHC0xRA7KpV1U7DrAnCPjzVyOk/karzWEepCOcTIDmwK8FwQ==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@next/swc-linux-x64-musl@16.4.4':
-    resolution: {integrity: sha512-40cr71PSdCV9zU2g0B1XG27af10tYU+9g8F+FtF3qSguQg0jSZDoxn0NrAvgFQ0cy9s0ZBA/00P9g/XL1O43xg==}
+  '@next/swc-linux-x64-musl@16.4.6':
+    resolution: {integrity: sha512-aM8CZ+OR2EwXaAYw7KGkW2GDmNDsLBIRe1MMRZCJPTdw/xhTD0IMUVO4sf3KqrzuRouGzwwLZn34+gFeVXiUQA==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@next/swc-win32-arm64-msvc@16.4.4':
-    resolution: {integrity: sha512-vFMiEbRZ+LYNeswslf4LuGuoPHE8JbtqV0GnmzbpnGNMs0uWaR2q98hu8M/UWGycNJERBXIUss+BGd3PIJ8VZg==}
+  '@next/swc-win32-arm64-msvc@16.4.6':
+    resolution: {integrity: sha512-U0p7/tEtqvHX2crhd841CDwKtp5CFkKXVjOhmfccR3Pvp64sj8KBwRqsvltqLOwVBbj0NtkxwXSDpEHYGbxeXQ==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [win32]
 
-  '@next/swc-win32-x64-msvc@16.4.4':
-    resolution: {integrity: sha512-jy2P4V8BDZ+CFCzYABHYRZ1CmyFhfmYe22i8KA4uEafdYPrUjJ3Ot+lx265mLWLHiZRIfBzCn3V1F17m0vzl9Q==}
+  '@next/swc-win32-x64-msvc@16.4.6':
+    resolution: {integrity: sha512-3ZG15/5WIdlTQsIEvc9sPTTSL5XFrlLklIKmfF4fwsDnoAhu6NcBDXsk3mbGxNyo6aVLEGex+fHCv2MahY7a9g==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [win32]
@@ -1807,22 +1807,25 @@ packages:
   '@standard-schema/utils@0.3.0':
     resolution: {integrity: sha512-e7Mew686owMaPJVNNLs55PUvgz371nKgwsc4vxE49zsODpJEnxgxRo2y/OKrqueavXgZNMDVj3DdHFlaSAeU8g==}
 
-  '@subbly/api-client@0.6.25':
-    resolution: {integrity: sha512-D6JYWnsz9IukAmW4dESDo/vKgmu1/aUr2V3TOMTwq1zuitSzc+uKWx5p4ls67z1wh/nTV+QRM2gdSxdeLS7AoQ==}
+  '@subbly/api-client@0.8.5':
+    resolution: {integrity: sha512-Qx780ZIYBOLmivorvPf12cGrg+htESecEPdAPiXddFYaRPSD+wFhoLX2dvKre57R8f9FUKpq2zsPNNTeYxXQyA==}
     engines: {node: '>=16'}
 
-  '@subbly/api-client@0.9.2':
-    resolution: {integrity: sha512-hlvtPKWKHCY5afX1vM2psP2YlV9F02BdlARQuDOD3+OMUcqmCahkHnFSs8F8kRkdsPA1e2MvfY+QCeE0bSObQw==}
+  '@subbly/api-client@0.9.3':
+    resolution: {integrity: sha512-79/pW0TpaRrz1TulR5Z8/KRCu3ykQve1n18d2q3U2xsy0Q35B9fF2zsYO2Hex4poq+z/BwRakuXBrO8E1O9D5Q==}
     engines: {node: '>=16'}
 
-  '@subbly/kit@0.3.4':
-    resolution: {integrity: sha512-nwPzl5qw2k/ygE3tX9AXOC+BXGnICcLjl6LUmW09cuRgmZZV6YJM9aHy19BuCL9x3xDXVydWvqJRN7h9S641yw==}
+  '@subbly/kit@0.2.2':
+    resolution: {integrity: sha512-eG2GG6CesOaiQ3NxEwHUtPZ+eMvO2ZhvIeh1VhiCsZPYXl8OJxPJ5ABWzpotz2rNpUiSTaRzJjUc90+OjF17EQ==}
 
-  '@subbly/react@0.3.5':
-    resolution: {integrity: sha512-LlbWE/tlqKO0n0MuSW11bo1fjKHiSkePVVYmtm4vtYubcRtUZBfg0k5i0+gcG8uyzLaIesy07QyqPLqAQx6FXw==}
+  '@subbly/kit@0.3.5':
+    resolution: {integrity: sha512-LufhJBNqiKndVSmGA6ugHjYyfJN0MrqrrASezgr5YO49f/bj4+yEZHDM6Q6JyI3Kz8HPqj7OfhpCLvUToD4u6w==}
 
-  '@subbly/sdk@0.6.25':
-    resolution: {integrity: sha512-KlxN7rwgiB9Sk2L2AyRSoFaBBl7ncDolAfRxu2RK4gxfGgCdw4CjdxOe7UFSnLMB/WDK3bBnZCVF49Hyjsrn/A==}
+  '@subbly/react@0.3.6':
+    resolution: {integrity: sha512-L2+lC9oT/SY9PwgMzNFmzBY6F4gBmLg2Oosbc5nI0iDz+bG7Lq9Ccf7zDTEXyDc0S59xzQdJc9x/RDm04DRxgw==}
+
+  '@subbly/sdk@0.6.29':
+    resolution: {integrity: sha512-LRmSeuDdQYcHmPvufLlb6pZl2coMvPvJVoTmhSJYPuDBBk4+15hFlD1BGoixT8hFfzraIncjNrHU16wAO9fYSg==}
     engines: {node: '>=16'}
 
   '@subbly/swc-plugin-add-element-source@0.4.0':
@@ -3024,8 +3027,8 @@ packages:
       react: ^16.8 || ^17 || ^18 || ^19 || ^19.0.0-rc
       react-dom: ^16.8 || ^17 || ^18 || ^19 || ^19.0.0-rc
 
-  next@16.4.4:
-    resolution: {integrity: sha512-Hu4pOw2x0RQ0TQabNWbpsNg/3+SZf+rLQwvfhBLnptv98GS4dcIVMlfEyn9jb2/ZJDSahhnUKEs0YrfarjGX3A==}
+  next@16.4.6:
+    resolution: {integrity: sha512-QZJiYhaZLJMo2KpkQGQIwvmd79WVsAWeYIU554a8d7zArS3si/IRy3lBNV/rtYhE70oLwdLYhPAXLPx8HwcwtA==}
     engines: {node: '>=20.9.0'}
     hasBin: true
     peerDependencies:
@@ -4145,30 +4148,30 @@ snapshots:
       outvariant: 1.4.3
       strict-event-emitter: 0.5.1
 
-  '@next/env@16.4.4': {}
+  '@next/env@16.4.6': {}
 
-  '@next/swc-darwin-arm64@16.4.4':
+  '@next/swc-darwin-arm64@16.4.6':
     optional: true
 
-  '@next/swc-darwin-x64@16.4.4':
+  '@next/swc-darwin-x64@16.4.6':
     optional: true
 
-  '@next/swc-linux-arm64-gnu@16.4.4':
+  '@next/swc-linux-arm64-gnu@16.4.6':
     optional: true
 
-  '@next/swc-linux-arm64-musl@16.4.4':
+  '@next/swc-linux-arm64-musl@16.4.6':
     optional: true
 
-  '@next/swc-linux-x64-gnu@16.4.4':
+  '@next/swc-linux-x64-gnu@16.4.6':
     optional: true
 
-  '@next/swc-linux-x64-musl@16.4.4':
+  '@next/swc-linux-x64-musl@16.4.6':
     optional: true
 
-  '@next/swc-win32-arm64-msvc@16.4.4':
+  '@next/swc-win32-arm64-msvc@16.4.6':
     optional: true
 
-  '@next/swc-win32-x64-msvc@16.4.4':
+  '@next/swc-win32-x64-msvc@16.4.6':
     optional: true
 
   '@noble/ciphers@1.3.0': {}
@@ -5072,41 +5075,49 @@ snapshots:
 
   '@standard-schema/utils@0.3.0': {}
 
-  '@subbly/api-client@0.6.25':
+  '@subbly/api-client@0.8.5':
     dependencies:
       camelcase-keys: 9.1.3
       qs: 6.14.0
       snakecase-keys: 6.0.0
 
-  '@subbly/api-client@0.9.2':
+  '@subbly/api-client@0.9.3':
     dependencies:
       camelcase-keys: 9.1.3
       qs: 6.14.0
       snakecase-keys: 6.0.0
 
-  '@subbly/kit@0.3.4':
+  '@subbly/kit@0.2.2':
     dependencies:
-      '@subbly/api-client': 0.9.2
-      '@subbly/sdk': 0.6.25
+      '@subbly/api-client': 0.8.5
+      '@subbly/sdk': 0.6.29
       lodash-es: 4.17.23
       tiny-typed-emitter: 2.1.0
 
-  '@subbly/react@0.3.5':
+  '@subbly/kit@0.3.5':
     dependencies:
-      '@subbly/api-client': 0.9.2
-      '@subbly/kit': 0.3.4
+      '@subbly/api-client': 0.9.3
+      '@subbly/sdk': 0.6.29
+      lodash-es: 4.17.23
+      tiny-typed-emitter: 2.1.0
+
+  '@subbly/react@0.3.6':
+    dependencies:
+      '@subbly/api-client': 0.9.3
+      '@subbly/kit': 0.3.5
       date-fns: 4.1.0
       lodash-es: 4.17.23
       react: 19.2.6
       react-dom: 19.2.6(react@19.2.6)
 
-  '@subbly/sdk@0.6.25':
+  '@subbly/sdk@0.6.29':
     dependencies:
-      '@subbly/api-client': 0.6.25
+      '@subbly/api-client': 0.8.5
+      '@subbly/kit': 0.2.2
 
-  '@subbly/swc-plugin-add-element-source@0.4.0(next@16.4.4(@babel/core@7.28.4)(@types/node@20.19.9)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))':
+  '@subbly/swc-plugin-add-element-source@0.4.0(next@16.4.6(@babel/core@7.28.4)(@types/node@20.19.9)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))':
     dependencies:
-      next: 16.4.4(@babel/core@7.28.4)(@types/node@20.19.9)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      next: 16.4.6(@babel/core@7.28.4)(@types/node@20.19.9)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
 
   '@swc/core-darwin-arm64@1.16.2':
     optional: true
@@ -6081,7 +6092,7 @@ snapshots:
 
   next-intl-swc-plugin-extractor@4.14.2: {}
 
-  next-intl@4.14.2(@swc/helpers@0.5.23)(next@16.4.4(@babel/core@7.28.4)(@types/node@20.19.9)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1):
+  next-intl@4.14.2(@swc/helpers@0.5.23)(next@16.4.6(@babel/core@7.28.4)(@types/node@20.19.9)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1):
     dependencies:
       '@eloqnt/config': 0.1.0
       '@eloqnt/format-json': 0.1.0
@@ -6091,7 +6102,7 @@ snapshots:
       '@swc/core': 1.16.2(@swc/helpers@0.5.23)
       icu-minify: 4.14.2
       negotiator: 1.0.0
-      next: 16.4.4(@babel/core@7.28.4)(@types/node@20.19.9)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      next: 16.4.6(@babel/core@7.28.4)(@types/node@20.19.9)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       next-intl-swc-plugin-extractor: 4.14.2
       react: 19.3.1
       use-intl: 4.14.2(react@19.3.1)
@@ -6103,9 +6114,9 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  next@16.4.4(@babel/core@7.28.4)(@types/node@20.19.9)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  next@16.4.6(@babel/core@7.28.4)(@types/node@20.19.9)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
-      '@next/env': 16.4.4
+      '@next/env': 16.4.6
       '@swc/helpers': 0.5.23
       baseline-browser-mapping: 2.10.35
       caniuse-lite: 1.0.30001743
@@ -6114,14 +6125,14 @@ snapshots:
       react-dom: 19.3.1(react@19.3.1)
       styled-jsx: 5.1.6(@babel/core@7.28.4)(react@19.3.1)
     optionalDependencies:
-      '@next/swc-darwin-arm64': 16.4.4
-      '@next/swc-darwin-x64': 16.4.4
-      '@next/swc-linux-arm64-gnu': 16.4.4
-      '@next/swc-linux-arm64-musl': 16.4.4
-      '@next/swc-linux-x64-gnu': 16.4.4
-      '@next/swc-linux-x64-musl': 16.4.4
-      '@next/swc-win32-arm64-msvc': 16.4.4
-      '@next/swc-win32-x64-msvc': 16.4.4
+      '@next/swc-darwin-arm64': 16.4.6
+      '@next/swc-darwin-x64': 16.4.6
+      '@next/swc-linux-arm64-gnu': 16.4.6
+      '@next/swc-linux-arm64-musl': 16.4.6
+      '@next/swc-linux-x64-gnu': 16.4.6
+      '@next/swc-linux-x64-musl': 16.4.6
+      '@next/swc-win32-arm64-msvc': 16.4.6
+      '@next/swc-win32-x64-msvc': 16.4.6
       babel-plugin-react-compiler: 1.0.0
       sharp: 0.35.5(@types/node@20.19.9)
     transitivePeerDependencies:
