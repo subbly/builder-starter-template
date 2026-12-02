@@ -1,5 +1,11 @@
 # subbly-builder-default
 
+## 1.4.0
+
+### Minor Changes
+
+- Site version 1.4.0. Replace agent-browser in the template image with the Playwright MCP server (`@playwright/mcp`, pinned) and its own Chromium, so the Builder's browser connector starts `playwright-mcp` without an install step
+
 ## 1.3.2
 
 ### Patch Changes
