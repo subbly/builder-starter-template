@@ -4,13 +4,14 @@ import { MARKETPLACES_DIR } from './marketplace'
 const UV_VERSION = '0.12.10'
 const PYTHON_VERSION = '3.13'
 const NETLIFY_CLI_VERSION = '27.5.0'
+const PLAYWRIGHT_MCP_VERSION = '0.0.86'
 const GLOBAL_PACKAGES = [
   `netlify-cli@${NETLIFY_CLI_VERSION}`,
   'pnpm',
   'pm2@7.0.4',
   'shadcn',
   'tsx',
-  'agent-browser',
+  `@playwright/mcp@${PLAYWRIGHT_MCP_VERSION}`,
 ]
 
 export type Environment = 'dev' | 'production'
@@ -29,7 +30,9 @@ export const createTemplate = (environment: Environment) => {
       `env UV_PYTHON_INSTALL_DIR=/opt/uv/python UV_PYTHON_BIN_DIR=/usr/local/bin uv python install ${PYTHON_VERSION} --default`
     )
     .runCmd(`npm install -g ${GLOBAL_PACKAGES.join(' ')}`)
-    .runCmd('HOME=/home/user agent-browser install --with-deps && chown -R user:user /home/user')
+    .runCmd(
+      'HOME=/home/user node "$(npm root -g)/@playwright/mcp/node_modules/playwright/cli.js" install --with-deps chromium && chown -R user:user /home/user'
+    )
     .copy('main', '/project/workspace/main')
     .copy('.subbly', '/project/workspace/.subbly')
     .copy(MARKETPLACES_DIR, '/project/workspace/.subbly/marketplaces')
