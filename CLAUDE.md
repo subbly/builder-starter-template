@@ -30,3 +30,7 @@ Never bump one file without the other.
 ## Plugin marketplace clone
 
 The template build clones the plugin marketplace (`marketplace.ts`) and ships it at `.subbly/marketplaces/<slug>`, so a new sandbox stages its default plugins without a git server call. The build needs read access to `https://git.subbly.io/subbly-plugins/subbly-plugins.git`: set `GIT_PLUGINS_READ_TOKEN`, or use your own git credentials. `PLUGINS_MARKETPLACE_URL` points it at another repo. The clone lands in the git-ignored `.cache/` and is made fresh on every build. Its config keeps only the plain remote URL; the token goes in a per-command header.
+
+## Database client
+
+`main/db` and the exact version of `drizzle-orm` in `main/package.json` are what a site reaches its tables with. The plugin `subbly-tables` ships the same files in its skill `install`, for sites made from an older template. After seeding the marketplace, the template build compares the two (`database-client.ts`) and stops on a difference. Change the plugin first and merge it to its main branch, then copy the files here.
